@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The SomethingOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- SomethingOS: NothingOS's search page has a flat search field on the page,
+     not an outlined card: the card (search_panel.xml) takes the page colour
+     and no outline. These Material colours are used only on this page. -->
+<resources>
+    <color name="somethingos_search_background">#000000</color>
+    <color name="materialColorSurfaceContainerLowest">#000000</color>
+    <color name="materialColorOutlineVariant">@android:color/transparent</color>
+    <color name="materialColorOnSurfaceVariant">#999999</color>
+</resources>

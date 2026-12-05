@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The SomethingOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- SomethingOS: the Settings search page in NothingOS's monochrome light
+     colours (the same as Settings: packages/apps/Settings res-somethingos),
+     instead of Material You. Replaces res/values/themes.xml's Theme.Settings,
+     adding the colour items. -->
+<resources>
+    <style name="Theme.Settings" parent="@android:style/Theme.DeviceDefault.Settings">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarDividerColor">@android:color/transparent</item>
+        <item name="android:colorBackground">#F1F1F1</item>
+        <item name="android:windowBackground">@color/somethingos_search_background</item>
+        <item name="android:textColorPrimary">#0E0E0E</item>
+        <item name="android:textColorSecondary">#6F6F6F</item>
+        <item name="android:textColorHint">#6F6F6F</item>
+        <item name="android:colorControlNormal">#0E0E0E</item>
+        <item name="android:colorAccent">#0E0E0E</item>
+        <item name="android:actionBarTheme">@style/ThemeOverlay.SomethingOS.SearchBar</item>
+    </style>
+
+    <!-- The search field's toolbar: text, hint, cursor and icons -->
+    <style name="ThemeOverlay.SomethingOS.SearchBar"
+        parent="@android:style/ThemeOverlay.Material.ActionBar">
+        <item name="android:textColorPrimary">#0E0E0E</item>
+        <item name="android:textColorHint">#6F6F6F</item>
+        <item name="android:colorControlNormal">#0E0E0E</item>
+        <item name="android:colorAccent">#0E0E0E</item>
+    </style>
+</resources>

@@ -20,6 +20,13 @@ package {
 android_library {
     name: "SettingsIntelligence-core",
     sdk_version: "system_current",
+    resource_dirs: [
+        "res",
+        // SomethingOS: NothingOS-style colours for the search page. Resources
+        // there replace ones of the same name in res/ and in libraries (it's
+        // the last overlay). Only resource files may go in it.
+        "res-somethingos",
+    ],
     srcs: [
         "src/**/*.java",
         "proto/**/*.proto",
